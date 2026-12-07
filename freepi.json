@@ -1,0 +1,9 @@
+{
+  "title": "Untung Aziburrahman — Portfolio",
+  "collections": {
+    "messages": {
+      "rule": "private-inbox",
+      "fields": ["name", "email", "message"]
+    }
+  }
+}
